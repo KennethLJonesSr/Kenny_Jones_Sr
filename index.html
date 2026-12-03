@@ -1,0 +1,92 @@
+# Kenny_Jones_Sr
+Online Representation of My IT Experience.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Project Name | Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">BrandName</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-outline" aria-label="Toggle theme">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Build something great, faster.</h1>
+        <p>A clean, modern landing page hosted directly on GitHub Pages. Customize the text, colors, and sections to fit your project or portfolio.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn-primary">Get Started</a>
+          <a href="#features" class="btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Key Features</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Fast & Lightweight</h3>
+            <p>Built with pure HTML, CSS, and JavaScript—no heavy frameworks or build steps required.</p>
+          </div>
+          <div class="card">
+            <h3>Mobile Responsive</h3>
+            <p>Adapts seamlessly to desktop, tablet, and smartphone screens out of the box.</p>
+          </div>
+          <div class="card">
+            <h3>Free Hosting</h3>
+            <p>Push your code to a GitHub repository and go live in seconds with GitHub Pages.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About This Project</h2>
+        <p class="about-text">
+          Use this section to tell visitors who you are, what problem your product solves, or showcase links to your GitHub repositories and social profiles.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Stay Updated</h2>
+        <p>Drop your email below to get updates or reach out.</p>
+        <form id="contact-form" class="contact-form">
+          <input type="email" id="email-input" placeholder="you@example.com" required />
+          <button type="submit" class="btn-primary">Subscribe</button>
+        </form>
+        <p id="form-message" class="form-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> BrandName. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
